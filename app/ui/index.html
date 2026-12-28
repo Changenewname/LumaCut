@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LumaCut</title
+  ><link rel="icon" href="logo.svg" /><link rel="stylesheet" href="style.css" />
+  <body>
+    <header id="topbar"></header>
+    <main>
+      <section id="top">
+        <article id="bin">
+          <div class="tabs" id="binTabs"></div>
+          <div id="library"></div>
+        </article>
+        <div class="divider" data-resize="left"></div>
+        <article id="preview">
+          <div class="tabs" id="program"></div>
+          <div id="stage">
+            <div id="screen">
+              <canvas id="canvas"></canvas>
+              <div id="guides"></div>
+              <div id="thirds"></div>
+            </div>
+          </div>
+          <div id="transport"></div>
+        </article>
+        <div class="divider" data-resize="right"></div>
+        <article id="inspector">
+          <div class="tabs" id="insTabs"></div>
+          <div id="props"></div>
+        </article>
+      </section>
+      <div class="divider" data-resize="bottom"></div>
+      <section id="bottom">
+        <article id="timeline">
+          <div id="toolbar"></div>
+          <div id="tracks">
+            <div id="corner"></div>
+            <div id="ruler"><div id="ticks"></div></div>
+            <div id="heads"></div>
+            <div id="scroll">
+              <div id="lanes"></div>
+              <div id="playhead"></div>
+            </div>
+          </div>
+        </article>
+        <article id="levels"></article>
+      </section>
+    </main>
+    <div hidden id="menu"></div>
+    <div id="toast" hidden></div>
+    <dialog id="dialog"></dialog>
+    <input
+      type="file"
+      hidden
+      id="mediaInput"
+      multiple
+      accept="video/*,audio/*,image/*,.apng,.mkv,.mxf,.mts,.m2ts,.flv,.wma,.aif,.aiff,.heic,.srt"
+    />
+    <input type="file" hidden id="projectInput" accept=".lcut" />
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

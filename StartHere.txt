@@ -1,0 +1,16 @@
+LumaCut 0.1.0  |  Windows x64
+
+完整解压到有写入权限的文件夹，双击 LumaCut.exe。请保留 app 目录。
+需要已安装的 Microsoft Edge 或 Google Chrome。无需登录。
+首次打开为示例工程。点“文件” → “新建工程”，导入素材，拖到轨道。
+空格播放或暂停，Ctrl+K 分割，Ctrl+S 打包工程，Ctrl+E 导出。
+齿轮 → 常规可以切换语言。导出的成片和工程在 app\Data\Exports。
+导入的素材副本在 app\Data\Media。升级或删除程序前请备份整个 Data 目录。
+请仅打开可信来源的工程和素材。长视频和高分辨率导出需要更多时间和磁盘空间。
+
+Extract the entire folder to a writable location and run LumaCut.exe.
+Keep the app folder next to it. Edge or Chrome is required. No sign-in.
+Choose File → New project, import media and drag clips onto the timeline.
+Space plays or pauses. Ctrl+K splits. Ctrl+S packages a project. Ctrl+E exports.
+Use the gear → General to change language. Exported files are in app\Data\Exports.
+Back up app\Data before upgrading. Only open trusted projects and media.
